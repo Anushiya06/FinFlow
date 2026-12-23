@@ -1,0 +1,8 @@
+# Onboarding appears only after the app has passed the PRAGMA cipher_version check.
+appId: com.anushiyak.finflow
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: 'Grow your Wealth Vault'
+    timeout: 30000

@@ -1,0 +1,25 @@
+{
+  "error": {
+    "title": "Something went wrong",
+    "body": "Please try again. If it keeps happening, restart the app.",
+    "retry": "Try again"
+  },
+  "db": {
+    "no_cipher": "This build cannot encrypt your data, so it will not open. Install a FinFlow development or release build.",
+    "key_lost": "Your saved data cannot be unlocked on this device. You can erase it and start again.",
+    "other": "We could not open your data. Please try again.",
+    "opening": "Opening your data",
+    "erase": "Erase data",
+    "confirm": "Yes, erase permanently"
+  },
+  "onboarding": {
+    "title0": "Grow your Wealth Vault",
+    "title1": "Pick your top 3 values",
+    "title2": "Your monthly income",
+    "intro": "Log daily, spend on what matters, and watch your coins pile up.",
+    "adult": "I am 18 or older",
+    "minimum": "Enter at least ₹1,000.",
+    "next": "Next",
+    "create": "Create my vault"
+  }
+}
